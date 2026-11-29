@@ -3,6 +3,25 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.93</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.93</h2>
+        <ul>
+          <li><b>Make a plan from the chat you are in.</b> With a chat open, "+ New plan" now offers "Use this chat". The plan is written from what you already worked out there, and you stay in that chat.</li>
+          <li><b>Still want a clean start?</b> Pick "New chat" and it works like before.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sun, 29 Nov 2026 01:54:13 +0000</pubDate>
+      <sparkle:version>143</sparkle:version>
+      <sparkle:shortVersionString>1.6.93</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.93/BerriesCode-1.6.93.zip"
+        sparkle:edSignature="A3doumYqrJ/J/KY6if6JoYIRnthnfBxnlxG4uz207YfKkMNvdsoJGUUtrLefK6DlBjKGUJfMsZR7YeYp07qfBw=="
+        length="29676177"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.92</title>
       <description><![CDATA[
         <h2>What's new in 1.6.92</h2>
