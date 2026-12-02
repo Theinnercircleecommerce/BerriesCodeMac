@@ -3,6 +3,28 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.95</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.95</h2>
+        <ul>
+          <li><b>Folders inside projects.</b> Hover a project and click the folder button (or right-click it → New Folder) to group chats that belong together.</li>
+          <li><b>Folders in folders.</b> Right-click a folder → New Folder Inside, so a project can become a longer tree.</li>
+          <li><b>File a chat.</b> A chat's ··· menu → Move to Folder. "Out of Folder" puts it back.</li>
+          <li><b>New Chat Here.</b> The + on a folder starts a chat that lands straight in that folder.</li>
+          <li><b>Nothing on disk changes.</b> Folders are sidebar labels only. Deleting a folder keeps its chats; they move up one level.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 02 Dec 2026 02:36:10 GMT</pubDate>
+      <sparkle:version>145</sparkle:version>
+      <sparkle:shortVersionString>1.6.95</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.95/BerriesCode-1.6.95.zip"
+        sparkle:edSignature="LY+DbO2JbxtgCb8y1TAT2veD5Ne/uBiPVSfiZNPSWtV2ibub00RwOVquBCdQzX6TmIhhhUeRMCsm88/qgopMBg=="
+        length="29795739"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.94</title>
       <description><![CDATA[
         <h2>What's new in 1.6.94</h2>
