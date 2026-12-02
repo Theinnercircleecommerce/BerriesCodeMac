@@ -3,6 +3,28 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.96</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.96</h2>
+        <ul>
+          <li><b>Chats load only the tools they need.</b> Berries Code reads your message and starts only the matching helpers: Supabase for a database question, the browser for a link or funnel, the iPhone tester for iPhone work. A Supabase chat went from about 1.2 GB to about 0.2 GB.</li>
+          <li><b>Nothing to type.</b> If Claude still needs a tool that is off, it asks the app itself and carries on. You see one small line: "Loaded Browser for this chat".</li>
+          <li><b>Agents finish their work.</b> While an agent is still busy, "Send now" is greyed out and your message waits in line. It sends the moment the agents are done. The red Stop button still stops everything.</li>
+          <li><b>Clear stop reasons.</b> After you press Stop or the memory guard steps in, Claude is told exactly what happened, so it no longer guesses about "exit code 137".</li>
+          <li><b>Done means done.</b> The "finished" notification waits until background agents are finished too.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:48:00 GMT</pubDate>
+      <sparkle:version>146</sparkle:version>
+      <sparkle:shortVersionString>1.6.96</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.96/BerriesCode-1.6.96.zip"
+        sparkle:edSignature="0X9PcJg/NuqNME8byKb6rbL0Y7+4OUShG+nUw+yi3oSP3yIb1OT9e/B4QffSh5zkS2xbAecojBoC79yZU/CEAQ=="
+        length="29819405"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.95</title>
       <description><![CDATA[
         <h2>What's new in 1.6.95</h2>
