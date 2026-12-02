@@ -3,6 +3,25 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.97</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.97</h2>
+        <ul>
+          <li><b>Read Aloud sounds like your calls.</b> The speaker button on a reply now uses the same on-device voice you hear in a call. It is still free and runs only on your Mac.</li>
+          <li><b>Your choice.</b> Settings → Speech has a "Same voice as calls" switch. Turn it off to go back to the Apple voice you picked. The Speed slider works for both.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 02 Dec 2026 14:10:00 GMT</pubDate>
+      <sparkle:version>147</sparkle:version>
+      <sparkle:shortVersionString>1.6.97</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.97/BerriesCode-1.6.97.zip"
+        sparkle:edSignature="7K23L/KH6vZ9MZsT+87926NqRZTM1Dc+DjbK/Zh54eKAOPc+o8FIXCZA3DwlgD45pH4YNAvw1JubhjjrobVnDA=="
+        length="29827313"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.96</title>
       <description><![CDATA[
         <h2>What's new in 1.6.96</h2>
