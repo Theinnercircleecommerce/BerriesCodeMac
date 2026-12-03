@@ -3,6 +3,29 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.101</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.101</h2>
+        <ul>
+          <li><b>Modes like Claude Code, next to the message box.</b> Every chat shows its mode. Click it or press Shift+Tab to switch: Ask before acting → Auto-accept edits → Plan. Every new chat starts in Ask before acting.</li>
+          <li><b>Claude really asks now.</b> Before a command, a file change or anything outside the project you get an Allow / Deny prompt with the exact command or file. Allow once, allow for this chat, or deny. Your allowed and blocked command lists still apply.</li>
+          <li><b>Bypass is a separate switch.</b> It sits behind the ··· next to the mode, asks you to confirm, turns red, and only lasts for that chat.</li>
+          <li><b>Plan mode.</b> Claude only looks and plans, then shows the plan. Start building or keep planning.</li>
+          <li><b>No more Music / Photos pop-ups.</b> Chats can no longer scan your whole home folder or open your Music and Photos libraries, which is what made macOS ask.</li>
+          <li><b>Fix:</b> opening a second copy of the app no longer stops the chats running in the first.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:34:33 GMT</pubDate>
+      <sparkle:version>151</sparkle:version>
+      <sparkle:shortVersionString>1.6.101</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.101/BerriesCode-1.6.101.zip"
+        sparkle:edSignature="BSxYDza6Telfce8tqrfrrbmAdrRh+WoofG+ltjPewfQAxbw+izMhLnoR6/NMI/ntmmmT/vt9oOr+3BFDojVtBw=="
+        length="29969396"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.100</title>
       <description><![CDATA[
         <h2>What's new in 1.6.100</h2>
