@@ -3,6 +3,26 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.99</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.99</h2>
+        <ul>
+          <li><b>You're told when a helper is cut off.</b> If a chat leaves a helper working in the background and ends its answer, the helper gets cut off a little later. The chat now says so in a clear line and you get a notification on your Mac and phone, instead of a silent "finished".</li>
+          <li><b>Claude is told too.</b> On its next turn the chat knows which helper was cut off and that it has to finish that work itself.</li>
+          <li><b>A helper that is picked up again shows as working.</b> It used to stay marked as finished, so the chat looked done while the helper was still busy.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Thu, 03 Dec 2026 06:00:46 GMT</pubDate>
+      <sparkle:version>149</sparkle:version>
+      <sparkle:shortVersionString>1.6.99</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.99/BerriesCode-1.6.99.zip"
+        sparkle:edSignature="FD1su9yMiJmn2NlWuUI3dRZy1h6RcGTu4leXTNRi7+Hl2ii753687Q3DAIpssfyArTOnZ+FYycqZWsF89/M5DQ=="
+        length="29847592"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.98</title>
       <description><![CDATA[
         <h2>What's new in 1.6.98</h2>
