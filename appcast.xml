@@ -3,6 +3,26 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.104</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.104</h2>
+        <ul>
+          <li><b>Sounds per project.</b> Open a project's settings and pick its own "Finished" and "Needs You" sounds. Now you can tell by ear which project is done.</li>
+          <li>"Same as app" keeps the sound from Settings → Notifications. That's the default, so nothing changes until you pick one.</li>
+          <li>The project's sound also plays for its approvals and Claude's questions, and it moves with the project if you change its folder.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:45:00 GMT</pubDate>
+      <sparkle:version>154</sparkle:version>
+      <sparkle:shortVersionString>1.6.104</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.104/BerriesCode-1.6.104.zip"
+        sparkle:edSignature="OGefmUGpFWO8TSNieN4vu5yQC51RDv+upVzs0giBj40yuTcErMr3E00FYMMjwJpO23hdM/gElMfXoOfjzvwOAQ=="
+        length="30082288"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.103</title>
       <description><![CDATA[
         <h2>What's new in 1.6.103</h2>
