@@ -3,6 +3,26 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.100</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.100</h2>
+        <ul>
+          <li><b>Chats can read the other chats in their folder.</b> Start a chat inside a sidebar folder and say "look at all the chats in this folder and give me an overview". The chat reads them itself and writes it.</li>
+          <li><b>A chat knows which folder it is in.</b> "This folder" means the folder the chat sits in, including a chat you just started with New Chat Here. You can also name another folder.</li>
+          <li><b>Only the conversation is read.</b> What you typed, the replies, and which files changed. Tool output and thinking are left out, so even long chats fit.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Thu, 03 Dec 2026 07:45:00 GMT</pubDate>
+      <sparkle:version>150</sparkle:version>
+      <sparkle:shortVersionString>1.6.100</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.100/BerriesCode-1.6.100.zip"
+        sparkle:edSignature="1Ofiu35lC6vxe2SlGqXDBgqea/lS5k//uE40eH7whTpDszlN7EOmZjnWtyWsaVGFEvtZmNAityq2FRAM9GmIDg=="
+        length="29944237"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.99</title>
       <description><![CDATA[
         <h2>What's new in 1.6.99</h2>
