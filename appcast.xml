@@ -3,6 +3,27 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.102</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.102</h2>
+        <ul>
+          <li><b>Context ring next to the model.</b> A small ring with a percentage shows how full this chat is, measured against the real size of the model you picked (Fable 5.2, Opus 5.5 and Sonnet 5 hold 1M tokens). The "chat is getting long" warning now goes by that percentage too, on the Mac and the phone.</li>
+          <li><b>Compact button.</b> Click the ring, optionally type what to keep (like "the component list"), and press Compact. Older messages turn into a short summary so Claude keeps the gist and has room again.</li>
+          <li><b>You see every compaction.</b> A line in the chat says when it was compacted and how much smaller it got, including the automatic ones when a chat is nearly full. Reopened chats show it too, instead of the summary as a fake message.</li>
+          <li><b>⌘N starts a new chat</b> in the project you are in. The chat you leave stays in the sidebar.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Thu, 03 Dec 2026 13:20:00 GMT</pubDate>
+      <sparkle:version>152</sparkle:version>
+      <sparkle:shortVersionString>1.6.102</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.102/BerriesCode-1.6.102.zip"
+        sparkle:edSignature="G819h3dkIQ+EbybeaOeVe/iNGkP0QGXrXAnpV3aAMzD9ih/qaJSFVUm4/q4DX3BpntfPboZSQB/WnEQjVHmODw=="
+        length="30008032"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.101</title>
       <description><![CDATA[
         <h2>What's new in 1.6.101</h2>
