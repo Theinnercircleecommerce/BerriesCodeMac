@@ -3,6 +3,28 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.108</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.108</h2>
+        <ul>
+          <li><b>Chats now move like Chrome tabs.</b></li>
+          <li>Drag a chat's top bar sideways: the chats swap places as you go.</li>
+          <li>Drag it up or down off the row of top bars: it comes loose as its own window, right under your mouse.</li>
+          <li>Drag a chat window by its top bar onto the main window's row of top bars: it snaps in straight away, before you let go, and you can keep sliding it into place.</li>
+          <li>Let go anywhere else and it stays a window. Before, dropping it anywhere over a full-screen Berries Code snapped it back in, so it could never stay out.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Fri, 04 Dec 2026 05:55:00 GMT</pubDate>
+      <sparkle:version>158</sparkle:version>
+      <sparkle:shortVersionString>1.6.108</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.108/BerriesCode-1.6.108.zip"
+        sparkle:edSignature="vC6Mvun2e7f/lauK/JIzRKhrj7t1R8I9wwvkKwZOaLaVZbXVn5DHiWXqdq2lVIjD6KJnoa2+x8rklymXVLGOBQ=="
+        length="30176935"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.107</title>
       <description><![CDATA[
         <h2>What's new in 1.6.107</h2>
