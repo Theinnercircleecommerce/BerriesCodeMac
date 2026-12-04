@@ -3,6 +3,25 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.110</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.110</h2>
+        <ul>
+          <li><b>The message box fits narrow chats.</b> In split view or on a laptop screen the buttons under the message box no longer squash their words into tall columns.</li>
+          <li>When there is not enough room, the mode button shows only its icon, then the model button does too. Hover them to see the full name; clicking works as before.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Fri, 04 Dec 2026 07:35:00 GMT</pubDate>
+      <sparkle:version>160</sparkle:version>
+      <sparkle:shortVersionString>1.6.110</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.110/BerriesCode-1.6.110.zip"
+        sparkle:edSignature="lyaN+AI5rV8TJTZT+xiqs16atzPqgZnuDj/2cAQdMVrA/UQcAYD1xI+la0GIc2sxWevawo7CYgmKm9kgo5oWBA=="
+        length="30183270"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.109</title>
       <description><![CDATA[
         <h2>What's new in 1.6.109</h2>
