@@ -3,6 +3,27 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.113</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.113</h2>
+        <ul>
+          <li><b>Dragging chats in and out is smooth now.</b> While you drag, you move a picture of the chat, so nothing stutters. The real move happens the moment you let go.</li>
+          <li>Drag a chat's top bar off the top row and let go: it becomes its own window right there.</li>
+          <li>Drag it back over its own place in the top row: it drops straight back in. Over another chat, a purple line shows where it will go.</li>
+          <li>Drag a chat window by its top bar onto the main window's top row: a purple line shows where it will go in, and it goes in when you let go.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:45:00 GMT</pubDate>
+      <sparkle:version>163</sparkle:version>
+      <sparkle:shortVersionString>1.6.113</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.113/BerriesCode-1.6.113.zip"
+        sparkle:edSignature="3MUrs5tgVqiovsrc0hurj/Jb+OF4assvGVpZW/szwiAUT0SDEXwh0YbcmDUSvRfJ27jYGgOg9l4nGj8sRKVaAQ=="
+        length="30192168"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.112</title>
       <description><![CDATA[
         <h2>What's new in 1.6.112</h2>
