@@ -3,6 +3,27 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.107</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.107</h2>
+        <ul>
+          <li><b>Dragging chats in and out works now.</b> The app now follows your mouse the way window snappers like Magnet do, so it sees every press, drag and release, including while macOS itself is moving a window.</li>
+          <li>Drag a chat's top bar in split view: it comes loose as its own window and follows your mouse.</li>
+          <li>Drag a chat window by its top bar over the main window: the chats make room, and letting go drops it in.</li>
+          <li>No new permission is needed.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Fri, 04 Dec 2026 05:35:00 GMT</pubDate>
+      <sparkle:version>157</sparkle:version>
+      <sparkle:shortVersionString>1.6.107</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.107/BerriesCode-1.6.107.zip"
+        sparkle:edSignature="aVzgicaCzYj+12ufF4CzxtDcXwRKfrc9RdciMipVidiNX9+1CNmXOhbCMC7/b6Izwax9SJdJSsg0nPb6v16/Cg=="
+        length="30176509"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.106</title>
       <description><![CDATA[
         <h2>What's new in 1.6.106</h2>
