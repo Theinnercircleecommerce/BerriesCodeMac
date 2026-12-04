@@ -22,26 +22,6 @@
         type="application/octet-stream" />
     </item>
     <item>
-      <title>Version 1.6.110</title>
-      <description><![CDATA[
-        <h2>What's new in 1.6.110</h2>
-        <ul>
-          <li><b>Tearing a chat off is about 5 times faster.</b> Before, the whole conversation was rebuilt from scratch in the new window, which froze the app for almost a second on long chats. Now the same live chat view moves between the main window and its own window.</li>
-          <li><b>No more flicker when it snaps back in.</b> The window and the pane swap in the same frame, and the chats no longer animate while you slide one along the row.</li>
-          <li>Starting a chat's read-aloud voice no longer slows down every chat that leaves the screen.</li>
-        </ul>
-      ]]></description>
-      <pubDate>Fri, 04 Dec 2026 07:55:00 GMT</pubDate>
-      <sparkle:version>160</sparkle:version>
-      <sparkle:shortVersionString>1.6.110</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.110/BerriesCode-1.6.110.zip"
-        sparkle:edSignature="VSGwnVQsXyX8lXnHAbAxJY1DyvhPloVjS9lspLIVHTNwJ5ze9k9L32paMpNNFJ3ozHjoSPMtkSGVhUr7gg35Bw=="
-        length="30193891"
-        type="application/octet-stream" />
-    </item>
-    <item>
       <title>Version 1.6.109</title>
       <description><![CDATA[
         <h2>What's new in 1.6.109</h2>
