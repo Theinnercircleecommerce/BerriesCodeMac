@@ -3,6 +3,27 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.115</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.115</h2>
+        <ul>
+          <li><b>Chats now move like clips on a video timeline.</b> Pick a chat up by its top bar and bring it over the top of the main window: the other chats slide aside to open a gap right where your mouse is. Move left or right and the gap follows. Let go and the chat glides into the gap.</li>
+          <li>Pull it further down or onto another screen and let go: it becomes its own window right there, looking exactly the same.</li>
+          <li>A chat window works the same way: drag it by its top bar over the top of the main window, the chats slide aside, and it drops in.</li>
+          <li>No more purple line: you see the actual space it will go into.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Fri, 04 Dec 2026 10:25:00 GMT</pubDate>
+      <sparkle:version>165</sparkle:version>
+      <sparkle:shortVersionString>1.6.115</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.115/BerriesCode-1.6.115.zip"
+        sparkle:edSignature="5B/PiQjoVzb6/zF6INPFTsWJGRlBfP5JUY8S/JaOQrmdskYOq8NEtuHrAfBUBHhS5H2zhEpk0DWHj88Iye1yDQ=="
+        length="30198954"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.114</title>
       <description><![CDATA[
         <h2>What's new in 1.6.114</h2>
