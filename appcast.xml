@@ -3,6 +3,27 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.105</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.105</h2>
+        <ul>
+          <li><b>Pop a chat out into its own window.</b> In split view, drag a chat's top bar out of the window and let go. It opens as its own window with just that chat, no sidebar, so you can put it on another screen. The new window button on the bar does the same.</li>
+          <li><b>Drag it back to snap it in.</b> Drag the chat's window over the main window. A purple strip shows where it will go. Let go and it's a pane again. The "Put back" button does the same.</li>
+          <li>The chat keeps running the whole time: replies, your typed draft and approvals stay with it. Its Allow/Deny questions show up in its own window.</li>
+          <li>Popped-out chats come back where you left them after the app restarts. Closing one with the red button leaves the chat running in the background, like closing a pane.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Fri, 04 Dec 2026 04:35:00 GMT</pubDate>
+      <sparkle:version>155</sparkle:version>
+      <sparkle:shortVersionString>1.6.105</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.105/BerriesCode-1.6.105.zip"
+        sparkle:edSignature="qKGWcRzNqvIpcQpizC3cvyDqOSbSk2P7VQf75KlYeDj+naN60+0r96AjDAJrV+w+xsKKROb0kJmvy4IWzCEgCQ=="
+        length="30165888"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.104</title>
       <description><![CDATA[
         <h2>What's new in 1.6.104</h2>
