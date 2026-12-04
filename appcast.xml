@@ -3,6 +3,26 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.114</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.114</h2>
+        <ul>
+          <li><b>A chat in its own window now looks exactly like it does in the split view.</b> Square corners and the same top bar, with the put-back and close buttons on the right. No more change to a rounded Mac window when you let go.</li>
+          <li><b>Dragging a chat window over the main window no longer makes it disappear.</b> The marker that shows where it will go was pulling the main window in front of it.</li>
+          <li>Close a chat window with the ✕ on its bar or ⌘W. The chat keeps running.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Fri, 04 Dec 2026 10:05:00 GMT</pubDate>
+      <sparkle:version>164</sparkle:version>
+      <sparkle:shortVersionString>1.6.114</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.114/BerriesCode-1.6.114.zip"
+        sparkle:edSignature="mYNRcVf9Fo8WBW/Yuc1FcvqMGM0N4YrUylZ7uSV9HxzzeBkQrnjaLbvb5gXBjaFNBkugoO63PV2mzXZpJ1p4Bw=="
+        length="30193525"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.113</title>
       <description><![CDATA[
         <h2>What's new in 1.6.113</h2>
