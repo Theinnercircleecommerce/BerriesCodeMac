@@ -3,6 +3,27 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.106</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.106</h2>
+        <ul>
+          <li><b>Dragging a chat out now feels like tearing off a tab.</b> Grab a chat's top bar in split view and drag. After a few points it comes loose as a real window under your mouse and follows it. No button needed.</li>
+          <li><b>The other chats make room.</b> While you hold a chat window over the main window, the chats slide apart and a dashed space shows exactly where it will land. The window turns see-through so you can see the space. Let go to drop it in.</li>
+          <li>Let go anywhere else (another screen, the sidebar) and it stays its own window.</li>
+          <li>You can also use this to reorder chats: tear one off and drop it in a different spot.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Fri, 04 Dec 2026 05:15:00 GMT</pubDate>
+      <sparkle:version>156</sparkle:version>
+      <sparkle:shortVersionString>1.6.106</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.106/BerriesCode-1.6.106.zip"
+        sparkle:edSignature="7YAg/WGRkj78PBpYo6m32m/V7D1kt3kXI2OxNiePPy9JFVcPReh9P+PEA64tYrRoF4ckgC6xlm5wGNxmtErGAg=="
+        length="30169883"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.105</title>
       <description><![CDATA[
         <h2>What's new in 1.6.105</h2>
