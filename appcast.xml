@@ -3,6 +3,28 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.117</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.117</h2>
+        <ul>
+          <li><b>Simulators now show up in the Phone panel.</b> When a chat starts an iPhone or iPad simulator, the Phone panel opens and switches to it, so you can watch what it does.</li>
+          <li><b>One simulator at a time.</b> When a new one starts, the older one is turned off, so your Mac doesn't freeze.</li>
+          <li><b>The power button works again.</b> It now turns off every running simulator, not only the one the panel was showing.</li>
+          <li>Chats are told to reuse an existing simulator and never open Apple's simulator app.</li>
+          <li>Simulator commands that hang are stopped after a short wait, so the panel and the auto-off timer can't get stuck.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sat, 05 Dec 2026 13:30:00 GMT</pubDate>
+      <sparkle:version>167</sparkle:version>
+      <sparkle:shortVersionString>1.6.117</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.117/BerriesCode-1.6.117.zip"
+        sparkle:edSignature="7ZCwAdWwmFeUxIFhkhPH2n2L40YSTumbCPFKW21vy+xQsaDEi1q/ayR1bjpQvPfDdQBjw5FYfAEN+hpdenCMAA=="
+        length="30226819"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.116</title>
       <description><![CDATA[
         <h2>What's new in 1.6.116</h2>
