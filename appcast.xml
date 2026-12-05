@@ -3,6 +3,28 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.119</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.119</h2>
+        <ul>
+          <li><b>Stop now turns the simulator off too.</b> When you press Stop in a chat that was using a simulator, the simulator is killed straight away.</li>
+          <li><b>Quitting Berries Code turns off every simulator.</b></li>
+          <li><b>"Turn off" is instant.</b> The power button in the Phone panel and "Turn off" in the Mac meter now force-kill the simulator instead of asking it politely and waiting.</li>
+          <li><b>Chats can no longer create new simulators.</b> The app blocks it. They have to use the ones you already have, such as iPhone 17 Pro.</li>
+          <li>The Phone panel now shows simulators with any name, not only ones called iPhone or iPad.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <sparkle:version>169</sparkle:version>
+      <sparkle:shortVersionString>1.6.119</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.119/BerriesCode-1.6.119.zip"
+        sparkle:edSignature="CCDsCVnMIyPawRAmuBoAvfoAcJXMwiutl6oArieNwy+Nmoud+Cze1zMCYUBTzX7mU5sVYtRfKy17/Uog3YTQAw=="
+        length="30240869"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.118</title>
       <description><![CDATA[
         <h2>What's new in 1.6.118</h2>
