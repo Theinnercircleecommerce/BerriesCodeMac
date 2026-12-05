@@ -3,6 +3,24 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.120</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.120</h2>
+        <ul>
+          <li><b>The Mac meter no longer says "Busy" when nothing is going on.</b> It used to turn Busy whenever memory was fairly full, which on this Mac is almost always. Now Busy means memory is actually spilling onto the disk right now, or the processor is maxed out.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sat, 05 Dec 2026 15:30:00 GMT</pubDate>
+      <sparkle:version>170</sparkle:version>
+      <sparkle:shortVersionString>1.6.120</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.120/BerriesCode-1.6.120.zip"
+        sparkle:edSignature="oYrf/Gy7C3LBizSPqP/4xs8e8Etvy89duP73VX+Pu+kOoy/lnkF7y4jGe+nr5KLvxHq2QWVASdreIzAA6h1lDA=="
+        length="30240353"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.119</title>
       <description><![CDATA[
         <h2>What's new in 1.6.119</h2>
