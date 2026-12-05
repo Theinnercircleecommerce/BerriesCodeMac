@@ -3,6 +3,25 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.118</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.118</h2>
+        <ul>
+          <li><b>Opening the Phone panel never starts a simulator any more.</b> If one is already on, it shows it. If none is on, it lists your devices (iPhone, iPad) with a Turn on button each. Nothing starts until you click one.</li>
+          <li>The Mac load popover now counts simulators by device. It said "3 on" when you only have 2.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sat, 05 Dec 2026 14:00:00 GMT</pubDate>
+      <sparkle:version>168</sparkle:version>
+      <sparkle:shortVersionString>1.6.118</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.118/BerriesCode-1.6.118.zip"
+        sparkle:edSignature="jegVegAaQYY4xgj9Rz4cq3moO6YPBTQfA7/83A8pYhLi9pCU/wxzgx7cuz1WMe9/Q6kbcW/OtlfFZ9penFNDBA=="
+        length="30239473"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.117</title>
       <description><![CDATA[
         <h2>What's new in 1.6.117</h2>
