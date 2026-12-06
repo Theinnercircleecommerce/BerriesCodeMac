@@ -3,6 +3,25 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.121</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.121</h2>
+        <ul>
+          <li><b>Clear all in the Agents drawer.</b> One click removes every finished, failed or stopped agent. Running agents stay. It now also clears the chat's own agents, which the old Clear button skipped.</li>
+          <li><b>Old agents clear themselves.</b> A finished agent is removed from the drawer 24 hours after it stopped.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sun, 06 Dec 2026 03:20:00 GMT</pubDate>
+      <sparkle:version>171</sparkle:version>
+      <sparkle:shortVersionString>1.6.121</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.121/BerriesCode-1.6.121.zip"
+        sparkle:edSignature="ccLnkK1uawf/DR6MKvSu0jrlAYjuHhnbH2e/iWchy4xzwS3cuDMKcZ3U3oRxjcimv62wCNITfgdIeTctFqULDg=="
+        length="30248267"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.120</title>
       <description><![CDATA[
         <h2>What's new in 1.6.120</h2>
