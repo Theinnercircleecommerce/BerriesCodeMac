@@ -3,6 +3,24 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.123</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.123</h2>
+        <ul>
+          <li><b>Every status line now has a real icon.</b> "Loaded … for this chat", compacting, ticked plan steps, restores and info lines lost their emoji too, and the icons line up.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Mon, 07 Dec 2026 08:30:00 GMT</pubDate>
+      <sparkle:version>173</sparkle:version>
+      <sparkle:shortVersionString>1.6.123</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.123/BerriesCode-1.6.123.zip"
+        sparkle:edSignature="m5cm56s96yxPUNEzeHwTRrjO0Cj8FXr2LJiprMC7cxTh6ulU8ufJy64NlF5yeXlOR3LrHSdAXXeoAV+Ha30zCg=="
+        length="30250790"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.122</title>
       <description><![CDATA[
         <h2>What's new in 1.6.122</h2>
