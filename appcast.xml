@@ -3,6 +3,24 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.125</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.125</h2>
+        <ul>
+          <li><b>The chat's % ring on your iPhone.</b> The phone's message box now shows how full the chat is, like the ring on the Mac. Needs the new phone build.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Mon, 07 Dec 2026 10:30:00 GMT</pubDate>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>1.6.125</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.125/BerriesCode-1.6.125.zip"
+        sparkle:edSignature="5ypz0WxCQ66CgWXKA9Tx15Ckd671vtfX+8AixCBnDFmncekQpaaubo5fhGqmR9fCWuHpfXRNwWy18BIerwCgAw=="
+        length="30253287"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.124</title>
       <description><![CDATA[
         <h2>What's new in 1.6.124</h2>
