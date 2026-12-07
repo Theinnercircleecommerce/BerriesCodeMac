@@ -3,6 +3,24 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.124</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.124</h2>
+        <ul>
+          <li><b>Switch a chat's mode from your iPhone.</b> The phone app's message box gets the same mode button as the Mac: Ask, Edits, Plan, Project Only and Bypass. Bypass asks "are you sure" first. Needs the new phone build.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
+      <sparkle:version>174</sparkle:version>
+      <sparkle:shortVersionString>1.6.124</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.124/BerriesCode-1.6.124.zip"
+        sparkle:edSignature="DIjJgZkSvBhrA3gGiAOC9AySN/mh2aquGaszHcrr6XtWMJ5eQQI3vRjfoRiHKMrZPA7WxcizrjPsumMW3f0jAA=="
+        length="30252730"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.123</title>
       <description><![CDATA[
         <h2>What's new in 1.6.123</h2>
