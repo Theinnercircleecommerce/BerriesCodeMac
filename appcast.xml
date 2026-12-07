@@ -3,6 +3,25 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.127</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.127</h2>
+        <ul>
+          <li><b>Split view works on a laptop screen.</b> With 3 chats side by side on a MacBook, a chat no longer spills over the sidebar or the chat next to it.</li>
+          <li>In a narrow pane the message box shrinks to fit: tighter buttons, and Dictate + Call move into the ⋯ menu.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Mon, 07 Dec 2026 11:45:00 GMT</pubDate>
+      <sparkle:version>177</sparkle:version>
+      <sparkle:shortVersionString>1.6.127</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.127/BerriesCode-1.6.127.zip"
+        sparkle:edSignature="CpKYhiJuWvrD5biYp/XMYdyCYkyq/mZHj8Y7kWYaClI7jp6wTXfJU8iN2Etb5XvI0XlI9/5q1CSs8EoY93m0Bg=="
+        length="30255356"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.126</title>
       <description><![CDATA[
         <h2>What's new in 1.6.126</h2>
