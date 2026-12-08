@@ -3,6 +3,25 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.128</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.128</h2>
+        <ul>
+          <li><b>YouTube transcripts are now free.</b> When you share a YouTube link, the chat first uses YouTube's own captions: no credit spent, and a 1-hour video takes about 4 seconds.</li>
+          <li>Videos without captions, and Instagram, TikTok and other links, still use the paid route as before.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Tue, 08 Dec 2026 14:20:00 GMT</pubDate>
+      <sparkle:version>178</sparkle:version>
+      <sparkle:shortVersionString>1.6.128</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.128/BerriesCode-1.6.128.zip"
+        sparkle:edSignature="WjSzz1cunrUjMFpcVJpQkwcnC7rncI9/F6YK5ZQWMeE3D16xDazXc7lRwiRfXnMlb1DiIAuLQm+z15vcO9wLCQ=="
+        length="30264549"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.127</title>
       <description><![CDATA[
         <h2>What's new in 1.6.127</h2>
