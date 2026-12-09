@@ -3,6 +3,24 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.130</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.130</h2>
+        <ul>
+          <li><b>Chats in folders with _ or . in the name show up again.</b> Projects like "funnels_builder" said "No conversations yet" even though the chats were saved. They now appear in the sidebar.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 09 Dec 2026 09:45:00 GMT</pubDate>
+      <sparkle:version>180</sparkle:version>
+      <sparkle:shortVersionString>1.6.130</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.130/BerriesCode-1.6.130.zip"
+        sparkle:edSignature="LCA4YdtS8+7l+gwcf/zOvZMs/SKP9zUT5MFz0xOQtZq2hSXTlltge2bTr0nqH9CFCbX7D93eXNAOFjqP/BgLAA=="
+        length="30268561"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.129</title>
       <description><![CDATA[
         <h2>What's new in 1.6.129</h2>
