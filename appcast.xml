@@ -3,6 +3,26 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.132</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.132</h2>
+        <ul>
+          <li><b>Video transcripts are now free.</b> Instagram, TikTok, X, Rumble and video files on your Mac are now listened to on your own Mac instead of a paid service. A 1-minute reel takes about 5 seconds.</li>
+          <li>YouTube still uses YouTube's own captions first. Supadata and Deepgram are no longer used, so no more transcript credit is spent.</li>
+          <li>The first time, the app downloads a small speech model (142 MB) once.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Mon, 14 Dec 2026 02:30:00 GMT</pubDate>
+      <sparkle:version>182</sparkle:version>
+      <sparkle:shortVersionString>1.6.132</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.132/BerriesCode-1.6.132.zip"
+        sparkle:edSignature="4PEZeGpR+zLPCyluKfBDhyk9EB0eefTDf3nUR32LBhY8Ovd2uR2ie9FQb53ssV3NUX/npNNadvuHcqcwwCnmAg=="
+        length="30271280"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.131</title>
       <description><![CDATA[
         <h2>What's new in 1.6.131</h2>
