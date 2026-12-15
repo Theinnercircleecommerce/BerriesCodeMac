@@ -3,6 +3,26 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.133</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.133</h2>
+        <ul>
+          <li><b>Berrie can work in Berries Code for you.</b> Turn it on in Settings → Phone Remote → "Let Berrie start and continue chats". Berrie can then start a chat in one of your saved projects, or continue one, the way you do from your phone.</li>
+          <li>Claude still asks you before every edit or command. Berrie only uses chats in "Ask before acting" mode and can't approve anything, change modes or delete chats.</li>
+          <li>Messages from Berrie start with "[From Berrie]", so you always see who asked. It's off until you switch it on.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Tue, 15 Dec 2026 10:05:00 GMT</pubDate>
+      <sparkle:version>183</sparkle:version>
+      <sparkle:shortVersionString>1.6.133</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.133/BerriesCode-1.6.133.zip"
+        sparkle:edSignature="nMI1hOoLcJ5lkkfobz3YH8uHkl5GaWNiGEthmYrqGtjB5nmIeF6X9g8wzA6t4HyVSrM1iIVsfHFJ/3fVogxVAg=="
+        length="30298780"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.132</title>
       <description><![CDATA[
         <h2>What's new in 1.6.132</h2>
