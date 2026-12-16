@@ -3,6 +3,26 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.134</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.134</h2>
+        <ul>
+          <li><b>Click a file in a chat to open it.</b> When Claude names a file (like <code>docs/plan.md</code> or <code>ChatView.swift:42</code>), it's now underlined. Click it and it opens inside Berries Code.</li>
+          <li><b>Markdown files open ready to read.</b> .md files show formatted, like a chat reply, in a clean reading column. Use the Read / Edit switch at the top to change the text.</li>
+          <li>A file with a line number opens in the editor with that line selected.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 16 Dec 2026 09:25:00 GMT</pubDate>
+      <sparkle:version>184</sparkle:version>
+      <sparkle:shortVersionString>1.6.134</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.134/BerriesCode-1.6.134.zip"
+        sparkle:edSignature="IhUDUvymySh4udEl/Y8iAsaPWXKzboBOkiNWsSeiMbEZks3pd7MwenbGB0Ud3AbbjiMwg+fLJZ+YkTc+exLRCQ=="
+        length="30327255"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.133</title>
       <description><![CDATA[
         <h2>What's new in 1.6.133</h2>
