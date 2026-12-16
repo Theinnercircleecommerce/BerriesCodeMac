@@ -3,6 +3,24 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.135</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.135</h2>
+        <ul>
+          <li><b>Open With → Berries Code opens just the file.</b> Opening a file from Finder (or dropping it on the Dock icon) now opens it in the Editor only, without also opening a whole new Berries Code window.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 16 Dec 2026 09:55:00 GMT</pubDate>
+      <sparkle:version>185</sparkle:version>
+      <sparkle:shortVersionString>1.6.135</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.135/BerriesCode-1.6.135.zip"
+        sparkle:edSignature="x3S0yKwEZdYQT98lPHWgXkhouI3MRJHs7ZLcZEfcIYQHIVnbi/QR9pMj2HI3wBc/P0QSNijK/xls/y8p7U7PCg=="
+        length="30327240"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.134</title>
       <description><![CDATA[
         <h2>What's new in 1.6.134</h2>
