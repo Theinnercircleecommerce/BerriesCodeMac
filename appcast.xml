@@ -3,6 +3,24 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.136</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.136</h2>
+        <ul>
+          <li><b>Phone chats keep opening.</b> If a second Berries Code window was opened and closed again, chats on the iPhone could get stuck on "Reconnecting to your Mac" until a restart. The phone now always uses a window that is still open.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 16 Dec 2026 11:30:00 GMT</pubDate>
+      <sparkle:version>186</sparkle:version>
+      <sparkle:shortVersionString>1.6.136</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.136/BerriesCode-1.6.136.zip"
+        sparkle:edSignature="BK7Uz9L0ZEknwPJCm65sKWYUpCzcp548SOkEFgnwbvA5MyeyXcRjz0q37vSod+NMbuhTVwCoFjOLQFu46ZPyAQ=="
+        length="30329935"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.135</title>
       <description><![CDATA[
         <h2>What's new in 1.6.135</h2>
