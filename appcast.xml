@@ -3,6 +3,25 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.139</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.139</h2>
+        <ul>
+          <li><b>Allow from your Berrie Note board.</b> Double-click the board to press "Allow once" on the approval you can see in the window you're using. Only one approval at a time, never "allow for this chat", never plan approvals. Switch it off in Settings &gt; Permissions.</li>
+          <li><b>Local Network.</b> macOS asks once if Berries Code may talk to the board on your Wi-Fi: click Allow.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sat, 19 Dec 2026 07:19:04 GMT</pubDate>
+      <sparkle:version>189</sparkle:version>
+      <sparkle:shortVersionString>1.6.139</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.139/BerriesCode-1.6.139.zip"
+        sparkle:edSignature="7xpSl0DPCv/rEroGBS/EGQbzIHLY5wgvrvL2CqRB0Zjjy+4ddswegfNkHbZmuzpboTWqulwwBG8UJVLACuIzAg=="
+        length="30368202"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.138</title>
       <description><![CDATA[
         <h2>What's new in 1.6.138</h2>
