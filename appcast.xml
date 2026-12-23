@@ -3,6 +3,26 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.145</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.145</h2>
+        <ul>
+          <li><b>Allow for Chat.</b> The approval card in the top right has a third button: it stops that kind of request (commands, file changes, one tool) in that chat until you quit Berries Code.</li>
+          <li><b>One click clears the queue.</b> Allowing something for a chat now also answers the requests of that kind already waiting in it, on the Mac and the iPhone.</li>
+          <li><b>Smaller card, Apple colours.</b> Buttons on the right, one blue button, the rest neutral. Rest the mouse on a long command to read all of it.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 23 Dec 2026 03:45:07 GMT</pubDate>
+      <sparkle:version>195</sparkle:version>
+      <sparkle:shortVersionString>1.6.145</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.145/BerriesCode-1.6.145.zip"
+        sparkle:edSignature="4FSh/xv9fV6tz364vDhjLZs6VB/dEoDrPQmptEy2JfzC0E6yMJx+h93I9V/RhOTopw1sJVC4LFsaczSK7+boBw=="
+        length="30416976"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.144</title>
       <description><![CDATA[
         <h2>What's new in 1.6.144</h2>
