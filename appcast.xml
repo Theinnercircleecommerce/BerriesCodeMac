@@ -3,6 +3,25 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.146</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.146</h2>
+        <ul>
+          <li><b>Compacting stays visible.</b> Leave a chat while it is compacting and come back: it still shows "Compacting", then the result. Before, the loading vanished while the work went on unseen.</li>
+          <li><b>See it from other chats.</b> The sidebar shows the pulsing dot next to a chat until its compacting is done.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 23 Dec 2026 05:49:20 GMT</pubDate>
+      <sparkle:version>196</sparkle:version>
+      <sparkle:shortVersionString>1.6.146</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.146/BerriesCode-1.6.146.zip"
+        sparkle:edSignature="41pkkqImCL/Fv0YQyLnqA8+CjWlZy6rkH6eoy/4uSn5PkWd8ROM+DkHpwi8JJufyGOZBACUc1LGh0rJz0qHtBA=="
+        length="30417805"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.145</title>
       <description><![CDATA[
         <h2>What's new in 1.6.145</h2>
