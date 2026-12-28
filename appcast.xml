@@ -3,6 +3,24 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.150</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.150</h2>
+        <ul>
+          <li>Compact a chat from your iPhone: tap the ring that shows how full the chat is.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Mon, 28 Dec 2026 04:13:31 GMT</pubDate>
+      <sparkle:version>200</sparkle:version>
+      <sparkle:shortVersionString>1.6.150</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.150/BerriesCode-1.6.150.zip"
+        sparkle:edSignature="tNnpSHEokpDv9vVGNZbWq9rzjeRhUvXqAff5z2BN03W9ozKaQRFaRqVfOiBmNqofpN/Ih02k6TkeOOQTfY/jDA=="
+        length="30433791"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.149</title>
       <description><![CDATA[
         <h2>What's new in 1.6.149</h2>
