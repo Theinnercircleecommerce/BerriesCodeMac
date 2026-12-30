@@ -3,6 +3,27 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.151</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.151</h2>
+        <ul>
+          <li>The safety check works again. It looks at what Claude wants to do before it happens, for example to keep it out of your Photos and Music. It had stopped running without telling you.</li>
+          <li>If the check ever stops working, commands are now stopped and the chat shows a red warning.</li>
+          <li>Risky actions always ask: when one of your own safety hooks asks about something, or Claude wants to change its safety settings, you get a card every time, even after "Allow for this chat".</li>
+          <li>GPT (Codex) chats are switched off for now, because the safety check does not cover them yet. Claude chats work as usual.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 30 Dec 2026 04:29:39 GMT</pubDate>
+      <sparkle:version>201</sparkle:version>
+      <sparkle:shortVersionString>1.6.151</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.151/BerriesCode-1.6.151.zip"
+        sparkle:edSignature="NRFm31QMC/AtJ1sVaPe64tqJsyO0rKi87uJxtwZDT2zJfGmEf3nliOoQxIVJkxDnYhEcwJSoSQQ2cAyyns5RBA=="
+        length="30462480"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.150</title>
       <description><![CDATA[
         <h2>What's new in 1.6.150</h2>
