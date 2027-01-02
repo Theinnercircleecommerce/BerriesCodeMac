@@ -3,6 +3,26 @@
   <channel>
     <title>Berries Code</title>
     <item>
+      <title>Version 1.6.153</title>
+      <description><![CDATA[
+        <h2>What's new in 1.6.153</h2>
+        <ul>
+          <li>No more cards for things that certainly only read: looking at files in your work folders, Claude's own settings, skills and project notes, git history, and database lookups.</li>
+          <li>Cards still appear for everything that changes, deletes, sends, costs money or goes live, for files with keys or passwords, and whenever one of your safety hooks or rules asks. When in doubt, you get a card.</li>
+          <li>Each card and notification now says in plain words what will happen and to what, for example "Klonely: wants to edit checkout.tsx (3 lines)" or "Back Office: wants to DELETE 2 files: a.md, b.png". The iPhone shows the same words.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Sat, 02 Jan 2027 05:21:12 GMT</pubDate>
+      <sparkle:version>203</sparkle:version>
+      <sparkle:shortVersionString>1.6.153</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/Theinnercircleecommerce/BerriesCodeMac/releases/download/v1.6.153/BerriesCode-1.6.153.zip"
+        sparkle:edSignature="m405Xhh2FimM3a3b42wp86bmEJ7Ju9oaWW52Ll9XwPOZp9MfigSMcn0p96IIHk82B3ZsOLPHoMY48OSYMENXBg=="
+        length="30591260"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.6.152</title>
       <description><![CDATA[
         <h2>What's new in 1.6.152</h2>
